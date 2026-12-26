@@ -1,17 +1,35 @@
-# Hi, I'm Sharjeel
+<a href="https://sharjeel-baig-2gv.pages.dev"><img src="assets/banner.svg" width="100%" alt="Sharjeel Baig, Senior Software Engineer. Backends, data apps and AI tools."></a>
 
-I'm a senior software engineer in Lahore, Pakistan. I build backends and data apps with Python and Snowflake, and the interfaces people use them through.
+I'm based in Lahore, Pakistan. I build backends and data apps with Python and Snowflake, and the interfaces people use them through.
 
 **[See my portfolio](https://sharjeel-baig-2gv.pages.dev)**, which has case studies and a live API you can try. You can also find me on [LinkedIn](https://www.linkedin.com/in/sharjeel-baig-49a82020b).
 
 ## Recent work
 
-My recent work isn't on GitHub, so here's what it covers:
+My recent work isn't on GitHub, so here's what it covers. The pictures are illustrations, not screenshots.
 
-- **Hierarchy Builder and MCP server:** a web tool for grouping and totalling values in Power BI reports. Its MCP server lets Claude build the hierarchies.
-- **Data apps on Snowflake:** Streamlit front ends with Python behind them, including apps with Snowflake agents built in.
-- **ML pipelines in Snowflake:** stored procedures that run ML pipelines end to end and return results Power BI can read.
-- **Industrial safety monitoring:** my master's thesis. A fine-tuned YOLOv11 model reached 98.1% accuracy across 8 safety categories.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/hierarchy.svg" width="100%" alt="Claude building a financial hierarchy through an MCP server">
+      <p><b>Hierarchy Builder and MCP server</b><br>A web tool for grouping and totalling values in Power BI reports. Its MCP server lets Claude build the hierarchies.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/snowflake-apps.svg" width="100%" alt="A data app with editable records, KPIs and an agent chat">
+      <p><b>Data apps on Snowflake</b><br>Streamlit front ends with Python behind them, including apps with Snowflake agents built in.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/ml-pipelines.svg" width="100%" alt="Feature importance bars and a regression line">
+      <p><b>ML pipelines in Snowflake</b><br>Stored procedures that run ML pipelines end to end and return results Power BI can read.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/safety.svg" width="100%" alt="A camera view flagging a person in a restricted zone">
+      <p><b>Industrial safety monitoring</b><br>My master's thesis. A fine-tuned YOLOv11 model reached 98.1% accuracy across 8 safety categories.</p>
+    </td>
+  </tr>
+</table>
 
 ## What I use
 
