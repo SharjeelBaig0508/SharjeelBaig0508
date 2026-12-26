@@ -43,7 +43,9 @@ My recent work isn't on GitHub, so here's what it covers. The pictures are illus
 
 ## Public projects
 
-These are earlier projects, from 2022 and 2023.
+- [portfolio](https://github.com/SharjeelBaig0508/portfolio): the source of my portfolio site, built with Astro and a small serverless API
+
+These are from 2022 and 2023:
 
 - [Node-JS-Backend-Project](https://github.com/SharjeelBaig0508/Node-JS-Backend-Project): a content API with JWT login, admin roles, image uploads and email
 - [IoT-Data-House-Python](https://github.com/SharjeelBaig0508/IoT-Data-House-Python): a Flask and MongoDB backend for IoT device data
